@@ -1,12 +1,4 @@
-class Computer {
-    constructor(name) {
-        this.name = name;
-    }
-
-    run() {
-        console.log("The computer is now running...");
-    }
-}
+import Computer from "./Computer.js";
 
 class Macbook extends Computer {
     constructor(name, company) {
